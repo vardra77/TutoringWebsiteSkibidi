@@ -12,6 +12,24 @@
     }
 }
 
+@keyframes page-enter {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+html.page-intro body > nav,
+html.page-intro body > main,
+html.page-intro body > footer {
+    animation: page-enter 650ms ease-out both;
+}
+
 :root {
     --primary-color: #db0303;
     --secondary-color: #610e03;
@@ -636,6 +654,11 @@ input:hover {
     #classgrid>.class-card .material-symbols-outlined {
         transition: none;
     }
+    html.page-intro body > nav,
+    html.page-intro body > main,
+    html.page-intro body > footer {
+        animation: page-enter 650ms ease-out both;
+}
 }
 
 /*IPAD MEDIA QUERIES*/
