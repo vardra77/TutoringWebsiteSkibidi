@@ -135,6 +135,7 @@ nav {
     text-align: center;
     font-size: 17px;
     margin: 0 auto;
+    transition: 0.4s;
 }
 
 nav ul {
@@ -162,6 +163,9 @@ nav ul>li>a {
     padding: 1rem 20px;
     text-decoration: none;
     isolation: isolate;
+}
+nav a.active {
+    background: var(--content-gradient)
 }
 
 .theme-control button {
