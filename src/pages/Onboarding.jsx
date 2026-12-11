@@ -59,7 +59,7 @@ export default function Onboarding({ mode = 'login', isDark, onToggleTheme }) {
               <button type="button" onClick={() => changeMode(true)}>
                 <strong>Sign Up</strong>
               </button>
-            </div>
+            </div><br><br />
             <form onSubmit={handleSubmit}>
               <label htmlFor={isSigningUp ? 'new-email' : 'email'}>Email:</label>
               <input
