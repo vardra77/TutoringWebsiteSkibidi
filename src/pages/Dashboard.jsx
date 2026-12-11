@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./Apps.css";
+import "../styles/App.css";
 
 const weekdays = [
   "Sunday",

@@ -5,7 +5,7 @@ import faviconLight from './assets/faviconLight.ico';
 
 import Home from './pages/Home.jsx';
 import Onboarding from './pages/Onboarding.jsx'
-
+import Dashboard from './pages/Dashboard.jsx'
 export default function App() {
     const [user, setUser] = useState(null);
     const [isDark, setIsDark] = useState(() => document.documentElement.dataset.theme === 'dark');
@@ -37,6 +37,11 @@ export default function App() {
             <Route
                 path="/"
                 element={<Home isDark={isDark} onToggleTheme={() => setIsDark((current) => !current)} />}
+            />
+
+            <Route
+                path="/dashboard"
+                element={<Dashboard isDark={isDark} onToggleTheme={() => setIsDark((current) => !current)} />}
             />
 
             <Route

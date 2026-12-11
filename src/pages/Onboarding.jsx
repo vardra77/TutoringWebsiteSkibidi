@@ -79,6 +79,19 @@ export default function Onboarding({ mode = 'login', isDark, onToggleTheme }) {
                 required
               />
               <br /><br />
+              {isSigningUp && (
+                <>
+                  <label htmlFor={isSigningUp ? 'new-password' : 'password'}>Tutor Code:</label>
+                  <input
+                    type="password"
+                    id={isSigningUp ? 'new-password' : 'password'}
+                    name="password"
+                    autoComplete={isSigningUp ? 'new-password' : 'current-password'}
+                    required
+                  />
+                  <br /><br />
+                </>
+              )}
               <button type="submit">{isSigningUp ? 'Sign Up' : 'Login'}</button>
               {message && <p role="status">{message}</p>}
             </form>
